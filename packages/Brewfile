@@ -13,6 +13,9 @@ brew "unison"
 # Display directories as trees (with optional color/HTML output)
 brew "tree"
 
+# Better cat
+brew "bat"
+
 # Incremental parsing library used by neovim
 brew "tree-sitter"
 brew "tree-sitter-cli"
